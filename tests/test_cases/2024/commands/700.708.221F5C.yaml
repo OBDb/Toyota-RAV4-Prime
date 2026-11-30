@@ -1,6 +1,9 @@
 command_id: 700.708.221F5C
 test_cases:
 - expected_values:
+    RAV4PRIME_EOT_V2: 8
+  response: 70804621F5C30
+- expected_values:
     RAV4PRIME_EOT_V2: 10
   response: 70804621F5C32
 - expected_values:

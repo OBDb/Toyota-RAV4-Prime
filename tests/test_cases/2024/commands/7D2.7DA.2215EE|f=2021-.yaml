@@ -17,6 +17,9 @@ test_cases:
   response: 7DA056215EE293C
 - expected_values:
     RAV4PRIME_12V_V_V2: 14.47858
+  response: 7DA056215EE2E44
+- expected_values:
+    RAV4PRIME_12V_V_V2: 14.47858
   response: 7DA056215EE2E48
 - expected_values:
     RAV4PRIME_12V_V_V2: 14.47858
