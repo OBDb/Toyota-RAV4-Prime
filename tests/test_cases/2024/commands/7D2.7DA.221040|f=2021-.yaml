@@ -24,3 +24,6 @@ test_cases:
 - expected_values:
     RAV4PRIME_TRANSAXLE_OIL_T: 9
   response: 7DA06621040D73031
+- expected_values:
+    RAV4PRIME_TRANSAXLE_OIL_T: 8
+  response: 7DA06621040D83030

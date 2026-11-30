@@ -22,5 +22,8 @@ test_cases:
     RAV4PRIME_12V_C: 0.51126
   response: 7DA056215F78086
 - expected_values:
+    RAV4PRIME_12V_C: 0.69818
+  response: 7DA056215F780B7
+- expected_values:
     RAV4PRIME_12V_C: 0.89273
   response: 7DA056215F780EA

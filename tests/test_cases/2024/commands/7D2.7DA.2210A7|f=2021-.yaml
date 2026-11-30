@@ -1,6 +1,10 @@
 command_id: 7D2.7DA.2210A7|f=2021-
 test_cases:
 - expected_values:
+    RAV4PRIME_BOOSTING_CONV_T_HI: 5
+    RAV4PRIME_BOOSTING_CONV_T_LO: 5
+  response: 7DA076210A72D2D2E33
+- expected_values:
     RAV4PRIME_BOOSTING_CONV_T_HI: 7
     RAV4PRIME_BOOSTING_CONV_T_LO: 6
   response: 7DA076210A72F2E3030

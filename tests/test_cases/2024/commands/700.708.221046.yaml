@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     RAV4PRIME_COOLING_FAN_DUTY_RATIO: 0
   response: '7080462104600'
+- expected_values:
+    RAV4PRIME_COOLING_FAN_DUTY_RATIO: 36
+  response: '7080462104648'

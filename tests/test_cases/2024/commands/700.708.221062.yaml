@@ -1,6 +1,9 @@
 command_id: 700.708.221062
 test_cases:
 - expected_values:
+    RAV4PRIME_EXHAUST_VVT_OCV_CONTROL_DUTY: 10.45548
+  response: 7080562106206B1
+- expected_values:
     RAV4PRIME_EXHAUST_VVT_OCV_CONTROL_DUTY: 10.46159
   response: 7080562106206B2
 - expected_values:

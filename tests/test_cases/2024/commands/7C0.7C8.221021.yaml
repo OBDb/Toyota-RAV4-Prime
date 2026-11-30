@@ -7,6 +7,9 @@ test_cases:
     RAV4PRIME_BATTERY_VOLTAGE_7C0: 12.6
   response: 7C8046210217E
 - expected_values:
+    RAV4PRIME_BATTERY_VOLTAGE_7C0: 14.1
+  response: 7C8046210218D
+- expected_values:
     RAV4PRIME_BATTERY_VOLTAGE_7C0: 14.2
   response: 7C8046210218E
 - expected_values:
