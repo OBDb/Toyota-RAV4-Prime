@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     RAV4PRIME_EOT_V2: 29
   response: 70804621F5C45
+- expected_values:
+    RAV4PRIME_EOT_V2: 46
+  response: 70804621F5C56
