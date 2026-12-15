@@ -4,8 +4,5 @@ test_cases:
     RAV4PRIME_COOL_T: 8
   response: 7DA04621F0530
 - expected_values:
-    RAV4PRIME_COOL_T: 9
-  response: 7DA04621F0531
-- expected_values:
-    RAV4PRIME_COOL_T: 10
-  response: 7DA04621F0532
+    RAV4PRIME_COOL_T: 86
+  response: 7DA04621F057E
