@@ -1,0 +1,13 @@
+# Synthetic ISO-TP examples.
+command_id: 747.74F.227A53|fc=1,f=2021
+test_cases:
+- expected_values:
+    RAV4PRIME_HV_V_COARSE_7A53: 298.828125
+  response: |-
+    74F1009627A5312534B
+    74F219ABC0100000000
+- expected_values:
+    RAV4PRIME_HV_V_COARSE_7A53: 358.59375
+  response: |-
+    74F1009627A5312535A
+    74F219ABC0100000000
