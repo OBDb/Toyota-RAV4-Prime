@@ -1,0 +1,9 @@
+# Synthetic ISO-TP examples.
+command_id: 747.74F.227A76|f=2021
+test_cases:
+- expected_values:
+    RAV4PRIME_HV_SOC_7A76: 0
+  response: 74F04627A7600
+- expected_values:
+    RAV4PRIME_HV_SOC_7A76: 50.196078431
+  response: 74F04627A7680

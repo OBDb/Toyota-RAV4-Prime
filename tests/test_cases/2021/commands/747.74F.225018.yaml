@@ -1,0 +1,17 @@
+# Synthetic ISO-TP examples.
+command_id: 747.74F.225018|fc=1,f=2021
+test_cases:
+- expected_values:
+    RAV4PRIME_HV_T_1_5018: 20
+    RAV4PRIME_HV_T_2_5018: 24
+    RAV4PRIME_HV_T_3_5018: 34
+  response: |-
+    74F100962501846504A
+    74F219A546000000000
+- expected_values:
+    RAV4PRIME_HV_T_1_5018: 27
+    RAV4PRIME_HV_T_2_5018: 39
+    RAV4PRIME_HV_T_3_5018: 41
+  response: |-
+    74F10096250184D5859
+    74F219A5B6800000000
