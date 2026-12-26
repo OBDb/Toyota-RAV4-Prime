@@ -13,6 +13,12 @@ test_cases:
     7DA1009621F9A0E004F
     7DA2100032A00000000
 - expected_values:
+    RAV4PRIME_HVBAT_C: 163.2
+    RAV4PRIME_HVBAT_V: 325
+  response: |-
+    7DA1009621F9A0E0051
+    7DA2140066000000000
+- expected_values:
     RAV4PRIME_HVBAT_C: -23.9
     RAV4PRIME_HVBAT_V: 326
   response: |-
@@ -36,12 +42,6 @@ test_cases:
   response: |-
     7DA1009621F9A0E0052
     7DA21C0FFF400000000
-- expected_values:
-    RAV4PRIME_HVBAT_C: 0
-    RAV4PRIME_HVBAT_V: 332
-  response: |-
-    7DA1009621F9A0E0053
-    7DA2100000000000000
 - expected_values:
     RAV4PRIME_HVBAT_C: -79.2
     RAV4PRIME_HVBAT_V: 392
