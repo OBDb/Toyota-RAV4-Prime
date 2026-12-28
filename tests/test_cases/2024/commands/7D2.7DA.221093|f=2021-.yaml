@@ -1,0 +1,11 @@
+command_id: 7D2.7DA.221093|f=2021-
+test_cases:
+- expected_values:
+    RAV4PRIME_MOTOR_INVRT_COOLANT_T: 84
+  response: 7DA056210937C57
+- expected_values:
+    RAV4PRIME_MOTOR_INVRT_COOLANT_T: 85
+  response: 7DA056210937D50
+- expected_values:
+    RAV4PRIME_MOTOR_INVRT_COOLANT_T: 86
+  response: 7DA056210937EC7
