@@ -1,0 +1,6 @@
+command_id: 700.708.220103
+test_cases:
+- expected_values:
+    RAV4PRIME_ENG_ODO_RAW: 98030
+    RAV4PRIME_ENG_ODO_UNIT: MI
+  response: 7080762010302017EEE
