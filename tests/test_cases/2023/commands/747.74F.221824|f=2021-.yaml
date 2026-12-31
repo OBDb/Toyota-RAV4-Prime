@@ -1,0 +1,14 @@
+command_id: 747.74F.221824|f=2021-
+test_cases:
+- expected_values:
+    RAV4PRIME_BAT_HEATER_T: 12
+  response: 74F066218243E9D89
+- expected_values:
+    RAV4PRIME_BAT_HEATER_T: 12
+  response: 74F066218243E9DF9
+- expected_values:
+    RAV4PRIME_BAT_HEATER_T: 13
+  response: 74F066218243F9B09
+- expected_values:
+    RAV4PRIME_BAT_HEATER_T: 14
+  response: 74F06621824409AB9

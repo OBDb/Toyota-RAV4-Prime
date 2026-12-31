@@ -1,0 +1,17 @@
+command_id: 700.708.22105E
+test_cases:
+- expected_values:
+    RAV4PRIME_ECU_INTERNAL_T: 13
+  response: '7080462105E35'
+- expected_values:
+    RAV4PRIME_ECU_INTERNAL_T: 14
+  response: '7080462105E36'
+- expected_values:
+    RAV4PRIME_ECU_INTERNAL_T: 15
+  response: '7080462105E37'
+- expected_values:
+    RAV4PRIME_ECU_INTERNAL_T: 16
+  response: '7080462105E38'
+- expected_values:
+    RAV4PRIME_ECU_INTERNAL_T: 17
+  response: '7080462105E39'

@@ -1,0 +1,14 @@
+command_id: 700.708.221002
+test_cases:
+- expected_values:
+    RAV4PRIME_12V_V: 12.67575
+  response: '708056210022890'
+- expected_values:
+    RAV4PRIME_12V_V: 13.13473
+  response: 708056210022A08
+- expected_values:
+    RAV4PRIME_12V_V: 14.37008
+  response: 708056210022DFC
+- expected_values:
+    RAV4PRIME_12V_V: 14.39938
+  response: '708056210022E14'

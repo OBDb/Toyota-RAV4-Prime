@@ -1,0 +1,29 @@
+command_id: 7D2.7DA.221829|f=2021-
+test_cases:
+- expected_values:
+    RAV4PRIME_HVBAT_MAX_T: 16
+  response: 7DA056218294200
+- expected_values:
+    RAV4PRIME_HVBAT_MAX_T: 17
+  response: 7DA056218294300
+- expected_values:
+    RAV4PRIME_HVBAT_MAX_T: 18
+  response: 7DA056218294400
+- expected_values:
+    RAV4PRIME_HVBAT_MAX_T: 19
+  response: 7DA056218294500
+- expected_values:
+    RAV4PRIME_HVBAT_MAX_T: 20
+  response: 7DA056218294600
+- expected_values:
+    RAV4PRIME_HVBAT_MAX_T: 21
+  response: 7DA056218294700
+- expected_values:
+    RAV4PRIME_HVBAT_MAX_T: 22
+  response: 7DA056218294800
+- expected_values:
+    RAV4PRIME_HVBAT_MAX_T: 23
+  response: 7DA056218294900
+- expected_values:
+    RAV4PRIME_HVBAT_MAX_T: 24
+  response: 7DA056218294A00

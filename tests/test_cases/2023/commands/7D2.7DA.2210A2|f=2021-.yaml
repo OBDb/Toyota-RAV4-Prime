@@ -1,0 +1,50 @@
+command_id: 7D2.7DA.2210A2|f=2021-
+test_cases:
+- expected_values:
+    RAV4PRIME_RM_TQ: -3.75
+    RAV4PRIME_RM_TQ_REQ: -274
+  response: |-
+    7DA100C6210A27EEE7F
+    7DA21E004007FE20400
+- expected_values:
+    RAV4PRIME_RM_TQ: -0.125
+    RAV4PRIME_RM_TQ_REQ: -1
+  response: |-
+    7DA100C6210A27FFF80
+    7DA210004007FFF0000
+- expected_values:
+    RAV4PRIME_RM_TQ: 0
+    RAV4PRIME_RM_TQ_REQ: -1
+  response: |-
+    7DA100C6210A27FFF80
+    7DA2100040080000400
+- expected_values:
+    RAV4PRIME_RM_TQ: -0.125
+    RAV4PRIME_RM_TQ_REQ: 0
+  response: |-
+    7DA100C6210A2800080
+    7DA210004007FFF0000
+- expected_values:
+    RAV4PRIME_RM_TQ: 42.75
+    RAV4PRIME_RM_TQ_REQ: 114
+  response: |-
+    7DA100C6210A2807281
+    7DA217A040081560400
+- expected_values:
+    RAV4PRIME_RM_TQ: -1.375
+    RAV4PRIME_RM_TQ_REQ: 4203
+  response: |-
+    7DA100C6210A2906B7F
+    7DA21EF04007FF50400
+- expected_values:
+    RAV4PRIME_RM_TQ: 0
+    RAV4PRIME_RM_TQ_REQ: 8399
+  response: |-
+    7DA100C6210A2A0CF80
+    7DA2100040280000400
+- expected_values:
+    RAV4PRIME_RM_TQ: -0.125
+    RAV4PRIME_RM_TQ_REQ: 8488
+  response: |-
+    7DA100C6210A2A12880
+    7DA210004027FFF0400
