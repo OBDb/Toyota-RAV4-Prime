@@ -1,0 +1,14 @@
+command_id: 7D2.7DA.2215F7|f=2021-
+test_cases:
+- expected_values:
+    RAV4PRIME_12V_C: -6.52686
+  response: 7DA056215F77951
+- expected_values:
+    RAV4PRIME_12V_C: 0.12597
+  response: 7DA056215F78021
+- expected_values:
+    RAV4PRIME_12V_C: 5.44748
+  response: 7DA056215F78594
+- expected_values:
+    RAV4PRIME_12V_C: 5.82132
+  response: 7DA056215F785F6

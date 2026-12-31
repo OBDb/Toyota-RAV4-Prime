@@ -1,0 +1,17 @@
+command_id: 7D2.7DA.221040|f=2021-
+test_cases:
+- expected_values:
+    RAV4PRIME_TRANSAXLE_OIL_T: 23
+  response: 7DA06621040CA603F
+- expected_values:
+    RAV4PRIME_TRANSAXLE_OIL_T: 22
+  response: 7DA06621040CAF03E
+- expected_values:
+    RAV4PRIME_TRANSAXLE_OIL_T: 18
+  response: 7DA06621040CF003A
+- expected_values:
+    RAV4PRIME_TRANSAXLE_OIL_T: 16
+  response: 7DA06621040D11038
+- expected_values:
+    RAV4PRIME_TRANSAXLE_OIL_T: 15
+  response: 7DA06621040D15037

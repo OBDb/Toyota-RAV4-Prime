@@ -1,0 +1,11 @@
+command_id: 700.708.221F46
+test_cases:
+- expected_values:
+    RAV4PRIME_AMBIENT_T: 11
+  response: 70804621F4633
+- expected_values:
+    RAV4PRIME_AMBIENT_T: 12
+  response: 70804621F4634
+- expected_values:
+    RAV4PRIME_AMBIENT_T: 13
+  response: 70804621F4635

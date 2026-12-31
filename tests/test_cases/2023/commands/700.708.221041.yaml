@@ -1,0 +1,14 @@
+command_id: 700.708.221041
+test_cases:
+- expected_values:
+    RAV4PRIME_ECT_IGN: 12.5
+    RAV4PRIME_ECT_INIT: 11.875
+  response: '708056210415453'
+- expected_values:
+    RAV4PRIME_ECT_IGN: 12.5
+    RAV4PRIME_ECT_INIT: 12.5
+  response: '708056210415454'
+- expected_values:
+    RAV4PRIME_ECT_IGN: 12.5
+    RAV4PRIME_ECT_INIT: 13.125
+  response: '708056210415455'

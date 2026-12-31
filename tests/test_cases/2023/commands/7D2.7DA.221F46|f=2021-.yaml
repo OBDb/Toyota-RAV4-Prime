@@ -1,0 +1,8 @@
+command_id: 7D2.7DA.221F46|f=2021-
+test_cases:
+- expected_values:
+    RAV4PRIME_AAT_7D2: 7
+  response: 7DA04621F462F
+- expected_values:
+    RAV4PRIME_AAT_7D2: 8
+  response: 7DA04621F4630

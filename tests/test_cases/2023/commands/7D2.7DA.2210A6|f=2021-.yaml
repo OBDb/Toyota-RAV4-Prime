@@ -1,0 +1,14 @@
+command_id: 7D2.7DA.2210A6|f=2021-
+test_cases:
+- expected_values:
+    RAV4PRIME_M_INVRT_MAX_T: 9
+    RAV4PRIME_RM_INVRT_COOL_T: 7
+  response: 7DA066210A62F3131
+- expected_values:
+    RAV4PRIME_M_INVRT_MAX_T: 20
+    RAV4PRIME_RM_INVRT_COOL_T: 7
+  response: 7DA066210A62F313C
+- expected_values:
+    RAV4PRIME_M_INVRT_MAX_T: 18
+    RAV4PRIME_RM_INVRT_COOL_T: 15
+  response: 7DA066210A637313A
