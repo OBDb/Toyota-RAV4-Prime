@@ -4,11 +4,8 @@ test_cases:
     RAV4PRIME_LFP: 255.4
   response: 708056210CD89FA
 - expected_values:
-    RAV4PRIME_LFP: 255.7
-  response: 708056210CD89FD
-- expected_values:
     RAV4PRIME_LFP: 256.2
   response: 708056210CD8A02
 - expected_values:
-    RAV4PRIME_LFP: 393.6
-  response: 708056210CD8F60
+    RAV4PRIME_LFP: 614.3
+  response: 708056210CD97FF
