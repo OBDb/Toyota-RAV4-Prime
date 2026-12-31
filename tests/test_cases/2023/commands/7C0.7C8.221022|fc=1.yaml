@@ -1,6 +1,9 @@
 command_id: 7C0.7C8.221022|fc=1
 test_cases:
 - expected_values:
+    RAV4PRIME_FLV: 15.4
+  response: 7C8056210220604
+- expected_values:
     RAV4PRIME_FLV: 34.92
   response: 7C8056210220DA4
 - expected_values:
